@@ -1,0 +1,13 @@
+__pycache__/
+.venv/
+.env
+.env.local
+node_modules/
+dist/
+build/
+.DS_Store
+*.log
+*.sqlite
+*.db
+chroma/
+storage/
